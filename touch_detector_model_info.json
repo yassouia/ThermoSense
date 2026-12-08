@@ -1,0 +1,119 @@
+{
+  "model_name": "GradientBoosting",
+  "feature_columns": [
+    "nvme_drive_0_composite_c",
+    "nvme_drive_0_composite_delta_base",
+    "nvme_drive_0_composite_zscore_base",
+    "nvme_drive_0_composite_ema",
+    "nvme_drive_0_composite_diff_1",
+    "nvme_drive_0_composite_roll5_mean",
+    "nvme_drive_0_composite_roll5_std",
+    "nvme_drive_0_composite_roll10_slope_c_min",
+    "nvme_drive_0_composite_lag5s_delta",
+    "nvme_drive_0_composite_lag15s_delta",
+    "nvme_drive_0_sensor_1_c",
+    "nvme_drive_0_sensor_1_delta_base",
+    "nvme_drive_0_sensor_1_zscore_base",
+    "nvme_drive_0_sensor_1_ema",
+    "nvme_drive_0_sensor_1_diff_1",
+    "nvme_drive_0_sensor_1_roll5_mean",
+    "nvme_drive_0_sensor_1_roll5_std",
+    "nvme_drive_0_sensor_1_roll10_slope_c_min",
+    "nvme_drive_0_sensor_1_lag5s_delta",
+    "nvme_drive_0_sensor_1_lag15s_delta",
+    "nvme_drive_0_sensor_2_c",
+    "nvme_drive_0_sensor_2_delta_base",
+    "nvme_drive_0_sensor_2_zscore_base",
+    "nvme_drive_0_sensor_2_ema",
+    "nvme_drive_0_sensor_2_diff_1",
+    "nvme_drive_0_sensor_2_roll5_mean",
+    "nvme_drive_0_sensor_2_roll5_std",
+    "nvme_drive_0_sensor_2_roll10_slope_c_min",
+    "nvme_drive_0_sensor_2_lag5s_delta",
+    "nvme_drive_0_sensor_2_lag15s_delta",
+    "cpu_load_pct",
+    "cpu_load_delta_base",
+    "cpu_load_roll5_mean",
+    "cpu_load_roll10_mean",
+    "all_temps_delta_mean",
+    "all_temps_abs_delta_max",
+    "all_temps_spread_c"
+  ],
+  "dropped_static_columns": [
+    "thermal_zone_tz_tz00_c",
+    "thermal_zone_tz_tz00_delta_base",
+    "thermal_zone_tz_tz00_zscore_base",
+    "thermal_zone_tz_tz00_ema",
+    "thermal_zone_tz_tz00_diff_1",
+    "thermal_zone_tz_tz00_roll5_mean",
+    "thermal_zone_tz_tz00_roll5_std",
+    "thermal_zone_tz_tz00_roll10_slope_c_min",
+    "thermal_zone_tz_tz00_lag5s_delta",
+    "thermal_zone_tz_tz00_lag15s_delta"
+  ],
+  "relative_only": false,
+  "decision_threshold": 0.39,
+  "cv_metrics": {
+    "accuracy": 0.5936646641179684,
+    "balanced_accuracy": 0.5795308087583002,
+    "f1": 0.6963265306122449,
+    "roc_auc": 0.6299230767391424,
+    "decision_threshold": 0.39
+  },
+  "all_model_cv": {
+    "HistGradientBoosting": {
+      "accuracy": 0.5827416712179138,
+      "balanced_accuracy": 0.5692303369846178,
+      "f1": 0.6848184818481848,
+      "roc_auc": 0.6250845868931563,
+      "decision_threshold": 0.38
+    },
+    "GradientBoosting": {
+      "accuracy": 0.5936646641179684,
+      "balanced_accuracy": 0.5795308087583002,
+      "f1": 0.6963265306122449,
+      "roc_auc": 0.6299230767391424,
+      "decision_threshold": 0.39
+    },
+    "CalibratedSVC_RBF": {
+      "accuracy": 0.5248498088476242,
+      "balanced_accuracy": 0.5025364112202272,
+      "f1": 0.6863734679163662,
+      "roc_auc": 0.46258569279953327,
+      "decision_threshold": 0.38
+    },
+    "MLP_NeuralNet": {
+      "accuracy": 0.557618787547788,
+      "balanced_accuracy": 0.5432618618920205,
+      "f1": 0.6701954397394136,
+      "roc_auc": 0.5826237598903897,
+      "decision_threshold": 0.41
+    },
+    "ExtraTrees": {
+      "accuracy": 0.5827416712179138,
+      "balanced_accuracy": 0.5701730474475681,
+      "f1": 0.6797988264878457,
+      "roc_auc": 0.6050120872578065,
+      "decision_threshold": 0.46
+    },
+    "LogisticRegression": {
+      "accuracy": 0.5565264882577826,
+      "balanced_accuracy": 0.5442511997589722,
+      "f1": 0.657672849915683,
+      "roc_auc": 0.5229418783431251,
+      "decision_threshold": 0.43
+    },
+    "SoftVotingEnsemble": {
+      "accuracy": 0.5936646641179684,
+      "balanced_accuracy": 0.5829047198888594,
+      "f1": 0.6784788245462403,
+      "roc_auc": 0.6236283771989604,
+      "decision_threshold": 0.46
+    }
+  },
+  "n_rows": 1831,
+  "class_counts": {
+    "no_touch": 874,
+    "touching": 957
+  }
+}
